@@ -1,0 +1,8 @@
+:include .gitignore
+node_modules/
+build/
+dist/
+test/
+tests/
+**/*.spec.ts
+data/static/codefixes/
